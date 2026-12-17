@@ -1,9 +1,9 @@
 {
-  "name": "py_datastruct",
+  "name": "datastruct",
   "package": "py-datastruct",
   "version": "1.0.0",
-  "title": "مكتبة py_datastruct للغة APL",
-  "description": "مكتبة py_datastruct للغة APL. كلمات عربية للغة APL تلف حزمة datastruct.",
+  "title": "مكتبة datastruct للغة APL",
+  "description": "مكتبة datastruct للغة APL. كلمات عربية للغة APL تلف حزمة datastruct.",
   "entry": "py_datastruct_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
