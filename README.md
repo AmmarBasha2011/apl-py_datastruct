@@ -1,11 +1,11 @@
-# مكتبة py_datastruct للغة APL
+# مكتبة datastruct للغة APL
 
-مكتبة py_datastruct للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datastruct`.
+مكتبة datastruct للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datastruct`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل py_datastruct
+عمار مكتبة تحميل datastruct
 ```
 
 أو من داخل مشروعك:
