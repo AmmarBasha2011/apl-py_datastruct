@@ -1,21 +1,20 @@
 {
-  "name": "datastruct",
-  "package": "py-datastruct",
-  "version": "1.0.0",
-  "title": "مكتبة datastruct للغة APL",
-  "description": "مكتبة datastruct للغة APL. كلمات عربية للغة APL تلف حزمة datastruct. datastruct (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
-  "entry": "py_datastruct_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-datastruct",
-    "datastruct"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_datastruct"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_datastruct"
+ "name": "datastruct",
+ "package": "py-datastruct",
+ "version": "1.0.0",
+ "title": "مكتبة datastruct للغة APL",
+ "description": "مكتبة datastruct للغة APL. كلمات عربية للغة APL تلف حزمة datastruct. datastruct (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
+ "entry": "py_datastruct_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-datastruct"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_datastruct"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_datastruct"
 }
